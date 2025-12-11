@@ -1,0 +1,1 @@
+{"feature_names": ["avg_watch_time_per_day", "watch_hours", "last_login_days", "number_of_profiles", "payment_method"], "payment_method_options": ["Credit Card", "Crypto", "Debit Card", "Gift Card", "PayPal"]}
